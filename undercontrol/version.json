@@ -1,14 +1,14 @@
 {
-  "versione": "1.6.1",
-  "note": "Under Control 1.6.1 corregge l\u0027aggiornamento degli strumenti per Claude: su alcuni computer il collegamento fra Claude e Revit restava alla versione precedente e non trovava Revit. Dopo l\u0027aggiornamento riavvia Claude.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.6.1",
+  "versione": "1.7.0",
+  "note": "Under Control 1.7.0 dà a Claude gli strumenti per lavorare in Revit senza selezione: trova gli elementi, crea righe vuote o sulla tariffa di un\u0027altra, aggiunge categorie, legge gli importi. In Gestione Lavorazioni il badge «attuale» nei menu del tasto destro.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.7.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.6.1/UnderControl-2024-1.6.1.zip",
-      "sha256": "85f7d70e4396f627cd266f143bef54e8101e66d23e0491d0fbf448cbd83d9571",
-      "dimensione": 26369945
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.7.0/UnderControl-2024-1.7.0.zip",
+      "sha256": "3f489d77af9f8d893ff34a3e24ff6990b5c9328d8658c550cc73575f4546016a",
+      "dimensione": 26406619
     }
   ],
   "claude": {
@@ -18,5 +18,5 @@
     "sha256": "7d574f405016bafdff1bb66e4ae72fcc0b1da191e7d8d2261786a59d3216b9e0",
     "dimensione": 542900
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.6.1"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.7.0"
 }
