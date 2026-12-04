@@ -12,10 +12,10 @@
     }
   ],
   "claude": {
-    "versione": "1.8.0",
-    "richiedePlugin": "1.6.0",
-    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/claude/1.8.0/claude-1.8.0.zip",
-    "sha256": "35e4d8470bb7185be6d7efad93380e268e0c1e8cadcc0ef894c233df7da1277b",
+    "versione": "1.8.1",
+    "richiedePlugin": "1.6.1",
+    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/claude/1.8.1/claude-1.8.1.zip",
+    "sha256": "7d574f405016bafdff1bb66e4ae72fcc0b1da191e7d8d2261786a59d3216b9e0",
     "dimensione": 542900
   },
   "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.6.1"
