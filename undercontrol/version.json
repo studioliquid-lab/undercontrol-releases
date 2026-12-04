@@ -1,14 +1,14 @@
 {
-  "versione": "1.6.0",
-  "note": "Under Control 1.6.0 porta la Gestione Lavorazioni con lo stile nuovo, la stessa pagina della Web App, e il manuale dentro il plugin. Con la licenza che comprende la Web App arrivano il pannello «Web App», il Sync del modello e il lavoro sulle copie locali dei modelli condivisi.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.6.0",
+  "versione": "1.6.1",
+  "note": "Under Control 1.6.1 corregge l\u0027aggiornamento degli strumenti per Claude: su alcuni computer il collegamento fra Claude e Revit restava alla versione precedente e non trovava Revit. Dopo l\u0027aggiornamento riavvia Claude.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.6.1",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.6.0/UnderControl-2024-1.6.0.zip",
-      "sha256": "ca59cbbeae5561f2791da73e75ac6d463fe17cfe59e077358c080694cd9bcca9",
-      "dimensione": 26369845
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.6.1/UnderControl-2024-1.6.1.zip",
+      "sha256": "85f7d70e4396f627cd266f143bef54e8101e66d23e0491d0fbf448cbd83d9571",
+      "dimensione": 26369945
     }
   ],
   "claude": {
@@ -18,5 +18,5 @@
     "sha256": "35e4d8470bb7185be6d7efad93380e268e0c1e8cadcc0ef894c233df7da1277b",
     "dimensione": 542900
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.6.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.6.1"
 }
