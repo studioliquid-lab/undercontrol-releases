@@ -1,14 +1,14 @@
 {
-  "versione": "1.7.0",
-  "note": "Under Control 1.7.0 dà a Claude gli strumenti per lavorare in Revit senza selezione: trova gli elementi, crea righe vuote o sulla tariffa di un\u0027altra, aggiunge categorie, legge gli importi. In Gestione Lavorazioni il badge «attuale» nei menu del tasto destro.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.7.0",
+  "versione": "1.8.0",
+  "note": "Under Control 1.8.0 installa insieme il plugin e la Web App (prototipo), che ha una finestra sua con l\u0027assistente AI accanto. Claude lavora su lavorazioni, blocchi, tariffe, CME ed elementi del modello, in Revit e nella Web App.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.8.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.7.0/UnderControl-2024-1.7.0.zip",
-      "sha256": "3f489d77af9f8d893ff34a3e24ff6990b5c9328d8658c550cc73575f4546016a",
-      "dimensione": 26406619
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.8.0/UnderControl-2024-1.8.0.zip",
+      "sha256": "7d644d7f370d239ac318dc335e429e28d10c78aac0d9a2cba9ca55a38e223b68",
+      "dimensione": 26548621
     }
   ],
   "claude": {
@@ -18,5 +18,5 @@
     "sha256": "46940c873f6e87c7a3e132acf0b81c753d12067c8e826b4494c65f6c7b909017",
     "dimensione": 553523
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.7.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.8.0"
 }
