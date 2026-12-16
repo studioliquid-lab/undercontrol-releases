@@ -1,14 +1,14 @@
 {
-  "versione": "1.8.0",
-  "note": "Under Control 1.8.0 installa insieme il plugin e la Web App (prototipo), che ha una finestra sua con l\u0027assistente AI accanto. Claude lavora su lavorazioni, blocchi, tariffe, CME ed elementi del modello, in Revit e nella Web App.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.8.0",
+  "versione": "1.9.0",
+  "note": "Nella Web App lo Sfoglia mostra di nuovo le cartelle. Claude usa altri comandi della Web App (condizioni, dati generali, prezzari, «Da computo») e le istanze delle opere provvisionali restano sempre con la loro matrice.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.9.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.8.0/UnderControl-2024-1.8.0.zip",
-      "sha256": "7d644d7f370d239ac318dc335e429e28d10c78aac0d9a2cba9ca55a38e223b68",
-      "dimensione": 26548621
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.9.0/UnderControl-2024-1.9.0.zip",
+      "sha256": "607a1bed3cdf239e546d54bb9d02566f701cbd20707d4d2377cd6414688ad83a",
+      "dimensione": 26558997
     }
   ],
   "claude": {
@@ -18,5 +18,5 @@
     "sha256": "5a3291892242eef618f0cb92a4b3e185a8db0c622ec3b93c2a18492bee641cb1",
     "dimensione": 575892
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.8.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.9.0"
 }
