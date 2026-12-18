@@ -1,14 +1,14 @@
 {
-  "versione": "1.9.0",
-  "note": "Nella Web App lo Sfoglia mostra di nuovo le cartelle. Claude usa altri comandi della Web App (condizioni, dati generali, prezzari, «Da computo») e le istanze delle opere provvisionali restano sempre con la loro matrice.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.9.0",
+  "versione": "1.10.0",
+  "note": "Nella Web App la commessa ora è un computo solo, senza progetti, e le commesse di prima si aggiornano da sole. Barre, pannelli e menu più ordinati; in Revit cambiano solo i simboli dei pannelli.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.10.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.9.0/UnderControl-2024-1.9.0.zip",
-      "sha256": "607a1bed3cdf239e546d54bb9d02566f701cbd20707d4d2377cd6414688ad83a",
-      "dimensione": 26558997
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.10.0/UnderControl-2024-1.10.0.zip",
+      "sha256": "697d6b9212fa1fec9f9e0986d65fe484848f212f60ec94359462d601f572592d",
+      "dimensione": 26552614
     }
   ],
   "claude": {
@@ -18,5 +18,5 @@
     "sha256": "2e81fa8ed9db8aaa78d3299dceef09e1bf6ff034df7fbb44deeec88b15d77983",
     "dimensione": 550860
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.9.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.10.0"
 }
