@@ -1,14 +1,14 @@
 {
-  "versione": "1.10.0",
-  "note": "Nella Web App la commessa ora è un computo solo, senza progetti, e le commesse di prima si aggiornano da sole. Barre, pannelli e menu più ordinati; in Revit cambiano solo i simboli dei pannelli.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.10.0",
+  "versione": "1.11.0",
+  "note": "Nella Web App tipi, locali e parametri rinominati in Revit restano associati, e Revit in un\u0027altra lingua non cambia più il computo. Il Sync automatico riparte alla riapertura e non si ferma più per parametri e nomi; il CME ha i livelli liberi e la modalità Computo.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.11.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.10.0/UnderControl-2024-1.10.0.zip",
-      "sha256": "697d6b9212fa1fec9f9e0986d65fe484848f212f60ec94359462d601f572592d",
-      "dimensione": 26552614
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.11.0/UnderControl-2024-1.11.0.zip",
+      "sha256": "7882b796a245104afafca245e352d2f06256c0fa53911421f93beebf520ced88",
+      "dimensione": 26580716
     }
   ],
   "claude": {
@@ -18,5 +18,5 @@
     "sha256": "3ed6b136a8a048e2b493ebae9ad912e4fabe8763ab9bb4023675d645301a3da2",
     "dimensione": 549033
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.10.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.11.0"
 }
