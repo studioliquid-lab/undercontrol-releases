@@ -1,21 +1,21 @@
 {
-  "versione": "1.11.2",
+  "versione": "1.11.3",
   "note": null,
   "novita": null,
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.11.2/UnderControl-2024-1.11.2.zip",
-      "sha256": "cb906d99db6947826833080ca9eef32ff0ab74393aaf67dea56318df2622fbbd",
-      "dimensione": 26679797
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.11.3/UnderControl-2024-1.11.3.zip",
+      "sha256": "36193fef694502c0f0628a89e8abd787ca09f494c636fa69a0f1b88b1366dce4",
+      "dimensione": 26679805
     }
   ],
   "app": {
-    "versione": "1.11.2",
-    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.11.2/Studioliquid-App-1.11.2.zip",
-    "sha256": "ed9184415c50ad16e0e17ced57fb6c2f3f1aa9ea9d8b88b64f7dca4ba875a269",
-    "dimensione": 93120673
+    "versione": "1.11.3",
+    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.11.3/Studioliquid-App-1.11.3.zip",
+    "sha256": "47d4e1f431d9e6e9c3380800a1d5e19dc7296a62cd097428eeaa3d45737316b1",
+    "dimensione": 93120734
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.11.2"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.11.3"
 }
