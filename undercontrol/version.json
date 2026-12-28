@@ -1,14 +1,14 @@
 {
-  "versione": "1.12.0",
-  "note": "La Web App si chiama Studioliquid: una commessa può avere più modelli Revit con un computo solo, e il CME si limita alla vista o alla selezione di Revit. Questa volta va lanciato l\u0027installer su tutti i computer, lo stesso giorno; dalla prossima versione si aggiorna da sola.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.12.0",
+  "versione": "1.12.1",
+  "note": "Aprire un modello e chiuderlo senza salvare non fa più ripartire il Sync completo ogni volta.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.12.1",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.12.0/UnderControl-2024-1.12.0.zip",
-      "sha256": "a03c3e44d8d39250f725d7020a7fd91fbd6ecc3d92b9a977440c5fa2a51ecd67",
-      "dimensione": 26679906
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.12.1/UnderControl-2024-1.12.1.zip",
+      "sha256": "7f0aefda5350f44ff76c619a0ff373d4b52c9bfc9e19cd6fc1e8b593d2f7d2cd",
+      "dimensione": 26680471
     }
   ],
   "claude": {
@@ -19,10 +19,10 @@
     "dimensione": 562713
   },
   "app": {
-    "versione": "1.12.0",
-    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.12.0/Studioliquid-App-1.12.0.zip",
-    "sha256": "e2fbc2d198e22805e8347095cfce75f5c56dca9f72e44a6441582cd889212779",
-    "dimensione": 93121224
+    "versione": "1.12.1",
+    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.12.1/Studioliquid-App-1.12.1.zip",
+    "sha256": "0cece3c29e2c820450ad49a1e5dd541bed3d4ab472dbaf8cc16fa30a4e023381",
+    "dimensione": 93121393
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.12.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.12.1"
 }
