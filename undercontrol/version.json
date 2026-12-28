@@ -1,14 +1,14 @@
 {
-  "versione": "1.11.0",
-  "note": "Nella Web App tipi, locali e parametri rinominati in Revit restano associati, e Revit in un\u0027altra lingua non cambia più il computo. Il Sync automatico riparte alla riapertura e non si ferma più per parametri e nomi; il CME ha i livelli liberi e la modalità Computo.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.11.0",
+  "versione": "1.12.0",
+  "note": "La Web App si chiama Studioliquid: una commessa può avere più modelli Revit con un computo solo, e il CME si limita alla vista o alla selezione di Revit. Questa volta va lanciato l\u0027installer su tutti i computer, lo stesso giorno; dalla prossima versione si aggiorna da sola.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.12.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.11.0/UnderControl-2024-1.11.0.zip",
-      "sha256": "7882b796a245104afafca245e352d2f06256c0fa53911421f93beebf520ced88",
-      "dimensione": 26580716
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.12.0/UnderControl-2024-1.12.0.zip",
+      "sha256": "a03c3e44d8d39250f725d7020a7fd91fbd6ecc3d92b9a977440c5fa2a51ecd67",
+      "dimensione": 26679906
     }
   ],
   "claude": {
@@ -18,5 +18,11 @@
     "sha256": "17dd081a69d02b4e2e9fa17930cc7b631254d600c9a22e5bf3d80288fd2895f9",
     "dimensione": 552693
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.11.0"
+  "app": {
+    "versione": "1.12.0",
+    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.12.0/Studioliquid-App-1.12.0.zip",
+    "sha256": "e2fbc2d198e22805e8347095cfce75f5c56dca9f72e44a6441582cd889212779",
+    "dimensione": 93121224
+  },
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.12.0"
 }
