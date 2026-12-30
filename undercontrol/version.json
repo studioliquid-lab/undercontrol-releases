@@ -1,28 +1,28 @@
 {
-  "versione": "1.13.0",
-  "note": "Nella Web App i gruppi stanno uno dentro l\u0027altro, ogni lavorazione può avere un\u0027icona e il Gestionale crea clienti e commesse. Aggiorna tutti i computer lo stesso giorno: un computo salvato con questa versione non si apre più con quelle di prima.",
-  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.13.0",
+  "versione": "1.14.0",
+  "note": "Nella Web App chi ha il Gestionale parte da lì ed entra in ogni commessa con un doppio clic, anche senza modelli. I modelli si gestiscono nella home della commessa. Aggiorna tutti i computer lo stesso giorno: la Web App di prima non apre le commesse senza modelli.",
+  "novita": "https://github.com/studioliquid-lab/undercontrol-releases/releases/tag/v1.14.0",
   "nuovoIndirizzo": null,
   "pacchetti": [
     {
       "revit": "2024",
-      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.13.0/UnderControl-2024-1.13.0.zip",
-      "sha256": "c30ef7b2ef9e48e3f59f92df5db7623a0df6b400d0d558950e28c068d1a3d1c3",
-      "dimensione": 26718438
+      "url": "https://undercontrol-canale.studioliquid.workers.dev/download/2024/1.14.0/UnderControl-2024-1.14.0.zip",
+      "sha256": "1bcc3de160abf12b2837079b90fd905306e9936165dfac4bd624e908db095629",
+      "dimensione": 26754066
     }
   ],
   "claude": {
-    "versione": "1.15.0",
-    "richiedePlugin": "1.13.0",
-    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/claude/1.15.0/claude-1.15.0.zip",
-    "sha256": "30146a6bd673d99e21fc37247e0fce11a180eee7b6ab2143e0c2879c5c7306d9",
-    "dimensione": 570501
+    "versione": "1.16.0",
+    "richiedePlugin": "1.14.0",
+    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/claude/1.16.0/claude-1.16.0.zip",
+    "sha256": "9a1b789724e87262ec4bdf8853eb7c6128a11873ce5c2c46c1f3009fab4ce861",
+    "dimensione": 570836
   },
   "app": {
-    "versione": "1.13.0",
-    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.13.0/Studioliquid-App-1.13.0.zip",
-    "sha256": "bcd0260a56f88f7aadc5606f1cfdd76218010f0e3c6a5bcb875057f3e222737d",
-    "dimensione": 94092063
+    "versione": "1.14.0",
+    "url": "https://undercontrol-canale.studioliquid.workers.dev/download/app/1.14.0/Studioliquid-App-1.14.0.zip",
+    "sha256": "1edd4ef30e8fcdea4e1eccf169b1665737e20fd852a776e6e59cec541528fa69",
+    "dimensione": 94126964
   },
-  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.13.0"
+  "installer": "https://undercontrol-canale.studioliquid.workers.dev/setup/1.14.0"
 }
